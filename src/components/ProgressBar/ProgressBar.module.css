@@ -1,0 +1,103 @@
+.wrapper {
+  display: grid;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+.meta {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.metaLabel,
+.metaValue {
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+}
+
+.metaValue {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.progress {
+  appearance: none;
+  background-color: var(--color-border-subtle);
+  border: none;
+  border-radius: var(--border-radius-full);
+  overflow: hidden;
+  width: 100%;
+}
+
+.progress::-webkit-progress-bar {
+  background-color: var(--color-border-subtle);
+}
+
+.progress::-webkit-progress-value {
+  border-radius: var(--border-radius-full);
+}
+
+.progress::-moz-progress-bar {
+  border-radius: var(--border-radius-full);
+}
+
+.status-pass::-webkit-progress-value,
+.status-pass::-moz-progress-bar {
+  background-color: var(--color-success);
+}
+
+.status-fail::-webkit-progress-value,
+.status-fail::-moz-progress-bar {
+  background-color: var(--color-error);
+}
+
+.status-warning::-webkit-progress-value,
+.status-warning::-moz-progress-bar {
+  background-color: var(--color-warning);
+}
+
+.status-pending::-webkit-progress-value,
+.status-pending::-moz-progress-bar {
+  background-color: var(--color-info);
+}
+
+.sm {
+  height: 0.5rem;
+}
+
+.md {
+  height: 0.75rem;
+}
+
+.lg {
+  height: 1rem;
+}
+
+.track {
+  background-color: var(--color-border-subtle);
+  border-radius: var(--border-radius-full);
+  overflow: hidden;
+  position: relative;
+}
+
+.indeterminate {
+  border-radius: var(--border-radius-full);
+  height: 100%;
+  left: -35%;
+  position: absolute;
+  top: 0;
+  width: 35%;
+  animation: indeterminate 1.25s var(--easing-standard) infinite;
+}
+
+@keyframes indeterminate {
+  0% {
+    left: -35%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}

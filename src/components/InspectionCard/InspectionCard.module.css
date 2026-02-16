@@ -1,0 +1,100 @@
+.card {
+  background-color: var(--color-surface-default);
+  border: var(--border-width) solid var(--color-border-default);
+  border-radius: var(--border-radius-md);
+  color: var(--color-text-primary);
+  display: grid;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  text-align: left;
+  width: 100%;
+}
+
+.compact {
+  gap: var(--spacing-sm);
+}
+
+.expanded {
+  box-shadow: var(--shadow-sm);
+  gap: var(--spacing-md);
+  padding: var(--spacing-xl);
+}
+
+.clickable {
+  cursor: pointer;
+  transition:
+    border-color var(--duration-base) var(--easing-standard),
+    box-shadow var(--duration-base) var(--easing-standard),
+    transform var(--duration-base) var(--easing-standard);
+}
+
+.clickable:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-0.0625rem);
+}
+
+.clickable:focus-visible {
+  box-shadow: 0 0 0 var(--border-width-thick) var(--color-primary-light);
+  outline: none;
+}
+
+.header {
+  align-items: flex-start;
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: space-between;
+}
+
+.productId {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-xs);
+  margin: 0;
+}
+
+.productName {
+  color: var(--color-text-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  margin: var(--spacing-xs) 0 0;
+}
+
+.metaGrid {
+  display: grid;
+  gap: var(--spacing-xs) var(--spacing-md);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.metaItem {
+  align-items: center;
+  color: var(--color-text-secondary);
+  display: inline-flex;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-xs);
+  margin: 0;
+}
+
+.footer {
+  border-top: var(--border-width) solid var(--color-border-subtle);
+  color: var(--color-text-tertiary);
+  display: flex;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xs);
+  justify-content: space-between;
+  padding-top: var(--spacing-sm);
+}
+
+@media (max-width: 48rem) {
+  .metaGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+}

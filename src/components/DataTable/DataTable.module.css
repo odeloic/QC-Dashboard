@@ -1,0 +1,100 @@
+.container {
+  background-color: var(--color-surface-default);
+  border: var(--border-width) solid var(--color-border-default);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+}
+
+.scrollWrap {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  min-width: 42rem;
+  width: 100%;
+}
+
+th,
+td {
+  border-bottom: var(--border-width) solid var(--color-border-subtle);
+  padding: 0 var(--spacing-lg);
+  text-align: left;
+}
+
+th {
+  background-color: var(--color-background-app);
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  height: 3.5rem;
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+td {
+  color: var(--color-text-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-md);
+  height: 3.5rem;
+}
+
+.sortButton {
+  align-items: center;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  gap: var(--spacing-xs);
+  letter-spacing: inherit;
+  padding: 0;
+  text-transform: inherit;
+}
+
+.sortButton:focus-visible {
+  outline: none;
+  text-decoration: underline;
+}
+
+.clickableRow {
+  cursor: pointer;
+}
+
+.clickableRow:hover {
+  background-color: var(--color-background-subtle);
+}
+
+.selectedRow {
+  background-color: var(--color-primary-light);
+  box-shadow: inset var(--border-width-thick) 0 0 var(--color-primary);
+}
+
+.emptyCell {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-md);
+  height: 5rem;
+  text-align: center;
+}
+
+.skeleton {
+  animation: pulse 1.2s var(--easing-standard) infinite;
+  background-color: var(--color-background-subtle);
+  border-radius: var(--border-radius-sm);
+  display: inline-block;
+  height: 1rem;
+  width: 80%;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
