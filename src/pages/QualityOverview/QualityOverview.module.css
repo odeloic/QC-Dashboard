@@ -1,0 +1,576 @@
+.page {
+  background: var(--color-background-app);
+  min-height: 100vh;
+  width: 100%;
+}
+
+.appHeader {
+  align-items: center;
+  background: var(--color-surface-default);
+  border-bottom: var(--border-width) solid var(--color-border-subtle);
+  display: flex;
+  height: 4rem;
+  justify-content: space-between;
+  padding: 0 var(--spacing-page-margin);
+}
+
+.brandRow {
+  align-items: center;
+  color: var(--color-text-primary);
+  display: inline-flex;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  gap: var(--spacing-sm);
+}
+
+.brandMark {
+  background: var(--color-primary);
+  border-radius: var(--border-radius-full);
+  display: inline-block;
+  height: 0.75rem;
+  width: 0.75rem;
+}
+
+.mainContent {
+  display: grid;
+  gap: var(--spacing-lg);
+  margin: 0 auto;
+  max-width: 100rem;
+  padding: var(--spacing-xl) var(--spacing-page-margin) var(--spacing-2xl);
+}
+
+.pageHeaderCard {
+  background: var(--color-surface-default);
+  border-bottom: var(--border-width) solid var(--color-border-default);
+  display: grid;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xl) var(--spacing-2xl);
+}
+
+.breadcrumbRow {
+  align-items: center;
+  color: var(--color-text-tertiary);
+  display: inline-flex;
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-xs);
+}
+
+.breadcrumbCurrent {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.titleRow {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.headerText {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.headerText h1 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  margin: 0;
+}
+
+.headerText p {
+  color: var(--color-secondary);
+  font-size: var(--font-size-md);
+  margin: 0;
+}
+
+.headerActions {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.filtersRow {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  justify-content: flex-end;
+}
+
+.dateRangeControl {
+  min-width: 21.25rem;
+  width: 21.25rem;
+}
+
+.filterControl {
+  min-width: 13.75rem;
+  width: 13.75rem;
+}
+
+.metricsGrid {
+  display: grid;
+  gap: var(--spacing-md);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.panel {
+  background: var(--color-surface-default);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--border-radius-md);
+  display: grid;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+}
+
+.panelHeader {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.panelHeader h2 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin: 0;
+}
+
+.panelHeader p {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+  margin: 0;
+}
+
+.trendLegend {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.legendItem {
+  align-items: center;
+  color: var(--color-text-secondary);
+  display: inline-flex;
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-xs);
+}
+
+.legendDot {
+  border-radius: var(--border-radius-full);
+  display: inline-block;
+  height: 0.5rem;
+  width: 0.5rem;
+}
+
+.trendLine {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.chartGridLine {
+  stroke: var(--color-border-subtle);
+  stroke-width: 1;
+}
+
+.passTrendLine {
+  background-color: var(--color-success);
+  stroke: var(--color-success);
+}
+
+.warningTrendLine {
+  background-color: var(--color-warning);
+  stroke: var(--color-warning);
+}
+
+.failTrendLine {
+  background-color: var(--color-error);
+  stroke: var(--color-error);
+}
+
+.chartAxisRow {
+  color: var(--color-text-tertiary);
+  display: flex;
+  font-size: var(--font-size-xs);
+  justify-content: space-between;
+}
+
+.chartEmptyState {
+  align-items: center;
+  border: var(--border-width) dashed var(--color-border-default);
+  border-radius: var(--border-radius-sm);
+  color: var(--color-text-tertiary);
+  display: flex;
+  justify-content: center;
+  min-height: 10rem;
+  text-align: center;
+}
+
+.chartEmptyState p {
+  margin: 0;
+}
+
+.statusAndDistribution {
+  display: grid;
+  gap: var(--spacing-md);
+  grid-template-columns: minmax(0, 1fr) minmax(20rem, 28.75rem);
+}
+
+.statusPanel {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.statusPanel h2 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin: 0;
+}
+
+.lineCardsGrid {
+  display: grid;
+  gap: var(--spacing-md);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.lineCard {
+  min-height: 8.375rem;
+}
+
+.lineStatusPill {
+  align-items: center;
+  border-radius: var(--border-radius-sm);
+  display: inline-flex;
+  font-size: var(--font-size-micro);
+  font-weight: var(--font-weight-medium);
+  gap: 0.125rem;
+  padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+.lineStatus-pass {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.lineStatus-warning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.lineStatus-fail {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
+
+.lineStatus-pending {
+  background: var(--color-info-bg);
+  color: var(--color-info);
+}
+
+.lineCard p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+  margin: 0;
+}
+
+.lineCard p:last-child {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.distributionPanel {
+  background: var(--color-surface-default);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--border-radius-md);
+  display: grid;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+}
+
+.defectChartLayout {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+
+.donutWrapper {
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.donutTrack {
+  fill: none;
+  stroke: var(--color-border-subtle);
+  stroke-width: 16;
+}
+
+.donutSegment {
+  fill: none;
+  stroke-width: 16;
+}
+
+.donutCenterLabel {
+  align-items: center;
+  display: grid;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.donutCenterLabel strong {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+}
+
+.donutCenterLabel span {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-xs);
+}
+
+.defectLegend {
+  background: var(--color-surface-default);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--border-radius-sm);
+  display: grid;
+  gap: 0.125rem;
+  list-style: none;
+  margin: 0;
+  padding: var(--spacing-sm);
+}
+
+.defectLegendItem {
+  align-items: center;
+  color: var(--color-text-secondary);
+  display: flex;
+  font-size: var(--font-size-sm);
+  justify-content: space-between;
+}
+
+.defectLabelRow {
+  align-items: center;
+  display: inline-flex;
+  gap: var(--spacing-xs);
+}
+
+.defectSwatch {
+  border-radius: var(--border-radius-full);
+  display: inline-block;
+  height: 0.5rem;
+  width: 0.5rem;
+}
+
+.surfaceDefect {
+  background-color: var(--color-primary);
+  stroke: var(--color-primary);
+}
+
+.dimensionalDefect {
+  background-color: var(--color-warning);
+  stroke: var(--color-warning);
+}
+
+.functionalDefect {
+  background-color: var(--color-success);
+  stroke: var(--color-success);
+}
+
+.cosmeticDefect {
+  background-color: var(--color-text-tertiary);
+  stroke: var(--color-text-tertiary);
+}
+
+.contaminationDefect {
+  background-color: var(--color-error);
+  stroke: var(--color-error);
+}
+
+.alertsSection {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.alertsHeader {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.alertsHeader h2 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin: 0;
+}
+
+.alertsList {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.emptyState {
+  align-items: center;
+  background: var(--color-background-subtle);
+  border: var(--border-width) dashed var(--color-border-default);
+  border-radius: var(--border-radius-sm);
+  display: grid;
+  gap: var(--spacing-xs);
+  justify-items: center;
+  min-height: 10rem;
+  padding: var(--spacing-lg);
+  text-align: center;
+}
+
+.emptyState h3,
+.emptyState p {
+  margin: 0;
+}
+
+.emptyState p {
+  color: var(--color-text-tertiary);
+}
+
+.errorState {
+  align-items: center;
+  background: var(--color-error-bg);
+  border: var(--border-width) solid var(--color-error);
+  border-radius: var(--border-radius-md);
+  color: var(--color-error);
+  display: grid;
+  gap: var(--spacing-sm);
+  justify-items: center;
+  margin: var(--spacing-2xl);
+  min-height: 12.5rem;
+  padding: var(--spacing-xl);
+  text-align: center;
+}
+
+.errorState h2,
+.errorState p {
+  margin: 0;
+}
+
+.skeletonBlock {
+  animation: pulse 1.2s var(--easing-standard) infinite;
+  background: var(--color-background-subtle);
+  border-radius: var(--border-radius-sm);
+}
+
+.pageTitleSkeleton {
+  height: 2.25rem;
+  width: min(26rem, 100%);
+}
+
+.pageSubSkeleton {
+  height: 1rem;
+  width: min(30rem, 100%);
+}
+
+.dateControlSkeleton {
+  height: 2.5rem;
+  width: 21.25rem;
+}
+
+.filterControlSkeleton {
+  height: 3.5rem;
+  width: 13.75rem;
+}
+
+.panelTitleSkeleton {
+  height: 1.5rem;
+  width: min(16rem, 60%);
+}
+
+.chartSkeleton {
+  height: 18.75rem;
+  width: 100%;
+}
+
+.lineCardSkeleton {
+  height: 7rem;
+  width: 100%;
+}
+
+.alertSkeleton {
+  height: 6.5rem;
+  width: 100%;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 80rem) {
+  .mainContent {
+    padding: var(--spacing-lg) var(--spacing-xl) var(--spacing-xl);
+  }
+
+  .titleRow {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+
+  .metricsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statusAndDistribution {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 48rem) {
+  .appHeader {
+    padding: 0 var(--spacing-lg);
+  }
+
+  .mainContent {
+    padding: var(--spacing-md) var(--spacing-lg) var(--spacing-lg);
+  }
+
+  .pageHeaderCard {
+    padding: var(--spacing-lg);
+  }
+
+  .headerText h1 {
+    font-size: var(--font-size-xl);
+  }
+
+  .filtersRow {
+    justify-content: stretch;
+  }
+
+  .dateRangeControl,
+  .filterControl {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .metricsGrid,
+  .lineCardsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .alertsHeader,
+  .headerActions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+
+  .dateControlSkeleton,
+  .filterControlSkeleton {
+    width: 100%;
+  }
+}

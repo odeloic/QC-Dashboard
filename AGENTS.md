@@ -112,6 +112,12 @@ Minimum checks for each UI task:
 - Color and surface usage
 - Interaction states (default/hover/focus/disabled/loading)
 
+Component parity rule:
+
+- If the referenced Pencil frame uses a reusable component variant and no equivalent React component exists yet, create that reusable component first (component + CSS module + story) before composing the page/screen.
+- Do not replace missing design-system components with one-off page markup unless explicitly instructed.
+- New components created from Pencil references must use existing design tokens and CSS variables from `src/styles/tokens/`.
+
 ## 9. Quality Standards
 
 - TypeScript strictness: avoid untyped props and data
@@ -126,4 +132,3 @@ Minimum checks for each UI task:
 - Commit message format: `[ODE-XXX] Short description`
 - Keep commits atomic (one concern per commit)
 - Open PR with a clear summary, testing notes, and design references
-
