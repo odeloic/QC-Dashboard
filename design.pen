@@ -1,0 +1,5353 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "5Bujw",
+      "x": 920,
+      "y": 0,
+      "name": "QC Component Library",
+      "width": 1720,
+      "fill": "$color-bg-page",
+      "layout": "vertical",
+      "gap": "$space-2xl",
+      "padding": "$space-2xl",
+      "children": [
+        {
+          "type": "frame",
+          "id": "UveYL",
+          "name": "Section/Data Display",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$space-lg",
+          "children": [
+            {
+              "type": "text",
+              "id": "OAxt7",
+              "name": "dataTitleA",
+              "fill": "$color-text-primary",
+              "content": "Data Display Components",
+              "fontFamily": "$font-primary",
+              "fontSize": "$typo-heading1",
+              "fontWeight": "$weight-semibold"
+            },
+            {
+              "type": "frame",
+              "id": "9Z9MF",
+              "name": "Data Components",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-xl",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "WeMK0",
+                  "name": "C1 KPI Card",
+                  "reusable": true,
+                  "width": 520,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000001A",
+                      "offset": {
+                        "x": 0,
+                        "y": 4
+                      },
+                      "blur": 6,
+                      "spread": -1
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000000F",
+                      "offset": {
+                        "x": 0,
+                        "y": 2
+                      },
+                      "blur": 4,
+                      "spread": -1
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": "$space-lg",
+                  "padding": "$space-xl",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "8ReOn",
+                      "name": "kpiTitleB",
+                      "fill": "$color-text-secondary",
+                      "content": "Yield Rate",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$typo-body",
+                      "fontWeight": "$weight-medium"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6oMDl",
+                      "name": "kpiValueRowB",
+                      "width": "fill_container",
+                      "gap": "$space-sm",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2kmvN",
+                          "name": "kpiValueB",
+                          "fill": "$color-text-primary",
+                          "content": "98.4",
+                          "fontFamily": "$font-primary",
+                          "fontSize": "$typo-display",
+                          "fontWeight": "$weight-semibold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "BoXyh",
+                          "name": "kpiUnitB",
+                          "fill": "$color-text-tertiary",
+                          "content": "%",
+                          "fontFamily": "$font-primary",
+                          "fontSize": "$typo-heading3",
+                          "fontWeight": "$weight-medium"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tOZ2H",
+                      "name": "kpiTrendRowB",
+                      "width": "fill_container",
+                      "gap": "$space-xs",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "HXhi0",
+                          "name": "kpiTrendIconB",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "trending-up",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-success"
+                        },
+                        {
+                          "type": "text",
+                          "id": "lsMxs",
+                          "name": "kpiTrendTextB",
+                          "fill": "$color-success",
+                          "content": "+2.1% vs last shift",
+                          "fontFamily": "$font-primary",
+                          "fontSize": "$typo-bodySmall",
+                          "fontWeight": "$weight-medium"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cBHtN",
+                      "name": "kpiSparkWrapB",
+                      "width": "fill_container",
+                      "height": 60,
+                      "fill": "$color-bg-subtle",
+                      "cornerRadius": "$radius-sm",
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "line",
+                          "id": "Hmsld",
+                          "x": 12,
+                          "y": 30,
+                          "name": "kpiSparkLineD",
+                          "width": 460,
+                          "height": 1,
+                          "stroke": {
+                            "thickness": 2,
+                            "fill": "$color-primary"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r2bA2",
+                  "name": "C2 Status Badge",
+                  "reusable": true,
+                  "fill": "$color-success-light",
+                  "cornerRadius": "$radius-sm",
+                  "gap": "$space-sm",
+                  "padding": [
+                    "$space-xs",
+                    "$space-sm"
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "zrkRI",
+                      "name": "badgeDotB",
+                      "fill": "$color-success",
+                      "width": 6,
+                      "height": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "zATd3",
+                      "name": "badgeLabelB",
+                      "fill": "$color-success",
+                      "content": "PASS",
+                      "fontFamily": "$font-primary",
+                      "fontSize": "$typo-micro",
+                      "fontWeight": "$weight-medium"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UX7KX",
+                  "name": "C3 Data Table",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Pl4hV",
+                      "name": "tblHeaderB",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$gray-50",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zqbqA",
+                          "name": "thCell1B",
+                          "width": 260,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Nqoi7",
+                              "name": "thText1B",
+                              "fill": "$color-text-secondary",
+                              "content": "INSPECTION ID",
+                              "fontFamily": "$font-primary",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-semibold",
+                              "letterSpacing": 0.5
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "JDZCO",
+                              "name": "thSort1B",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "arrow-up-down",
+                              "iconFontFamily": "lucide",
+                              "fill": "$gray-400"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xGMsP",
+                          "name": "thCell2B",
+                          "width": 220,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SaYB7",
+                              "name": "thText2B",
+                              "fill": "$color-text-secondary",
+                              "content": "LINE",
+                              "fontFamily": "$font-primary",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-semibold",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "NN9Mq",
+                          "name": "thCell3B",
+                          "width": 220,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "oVEGS",
+                              "name": "thText3B",
+                              "fill": "$color-text-secondary",
+                              "content": "RESULT",
+                              "fontFamily": "$font-primary",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-semibold",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "0NxRH",
+                          "name": "thCell4B",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q1r9K",
+                              "name": "thText4B",
+                              "fill": "$color-text-secondary",
+                              "content": "UPDATED",
+                              "fontFamily": "$font-primary",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-semibold",
+                              "letterSpacing": 0.5
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GvdWi",
+                      "name": "tblRow1B",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$color-primary-light",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1,
+                          "left": 2
+                        },
+                        "fill": "$color-primary"
+                      },
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Y3Nwf",
+                          "name": "r1Cell1B",
+                          "width": 260,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jpIBE",
+                              "name": "r1Text1B",
+                              "fill": "$color-text-primary",
+                              "content": "INSP-1042",
+                              "fontFamily": "$font-mono",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RmP5M",
+                          "name": "r1Cell2B",
+                          "width": 220,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "8hCyF",
+                              "name": "r1Text2B",
+                              "fill": "$color-text-primary",
+                              "content": "Line A",
+                              "fontFamily": "$font-primary",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iwxVK",
+                          "name": "r1Cell3C",
+                          "width": 220,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "IG6oh",
+                              "type": "ref",
+                              "ref": "r2bA2",
+                              "name": "r1StatusC"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jdjyF",
+                          "name": "r1Cell4C",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vstdx",
+                              "name": "r1Text4C",
+                              "fill": "$color-text-tertiary",
+                              "content": "2m ago",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rYJZs",
+                      "name": "tblRow2C",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$gray-50",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "4UorL",
+                          "name": "r2Cell1C",
+                          "width": 260,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "iHauP",
+                              "name": "r2Text1C",
+                              "fill": "$color-text-primary",
+                              "content": "INSP-1041",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GLp7W",
+                          "name": "r2Cell2C",
+                          "width": 220,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "NbApP",
+                              "name": "r2Text2C",
+                              "fill": "$color-text-primary",
+                              "content": "Line C",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "M8Hlq",
+                          "name": "r2Cell3C",
+                          "width": 220,
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "id": "kcxCG",
+                              "type": "ref",
+                              "ref": "r2bA2",
+                              "fill": "$color-warning-light",
+                              "name": "r2StatusC",
+                              "descendants": {
+                                "zrkRI": {
+                                  "fill": "$color-warning"
+                                },
+                                "zATd3": {
+                                  "content": "WARNING",
+                                  "fill": "$color-warning"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "8rRgH",
+                          "name": "r2Cell4C",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MBOkw",
+                              "name": "r2Text4C",
+                              "fill": "$color-text-tertiary",
+                              "content": "6m ago",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KEgGp",
+                  "name": "C4 Chart Container",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000001A",
+                      "offset": {
+                        "x": 0,
+                        "y": 4
+                      },
+                      "blur": 6,
+                      "spread": -1
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000000F",
+                      "offset": {
+                        "x": 0,
+                        "y": 2
+                      },
+                      "blur": 4,
+                      "spread": -1
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": "$space-lg",
+                  "padding": "$space-xl",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HxdJg",
+                      "name": "chartHeaderC",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "4oE4r",
+                          "name": "chartTitleWrapC",
+                          "layout": "vertical",
+                          "gap": "$space-xs",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "1ccZ8",
+                              "name": "chartTitleC",
+                              "fill": "$color-text-primary",
+                              "content": "Defect Trend by Hour",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-heading2",
+                              "fontWeight": "$weight-semibold"
+                            },
+                            {
+                              "type": "text",
+                              "id": "c6raH",
+                              "name": "chartSubC",
+                              "fill": "$color-text-tertiary",
+                              "content": "Last 24 hours",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OxxCs",
+                          "name": "chartActionC",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "$gray-100",
+                          "cornerRadius": "$radius-md",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "Z04lH",
+                              "name": "chartActionIconC",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "download",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-text-secondary"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8R0xb",
+                      "name": "chartPlotC",
+                      "width": "fill_container",
+                      "fill": "$gray-50",
+                      "cornerRadius": "$radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border-subtle"
+                      },
+                      "layout": "vertical",
+                      "gap": 48,
+                      "padding": [
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "line",
+                          "id": "aa7xT",
+                          "name": "chartGrid1C",
+                          "width": "fill_container",
+                          "height": 1,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border-subtle"
+                          }
+                        },
+                        {
+                          "type": "line",
+                          "id": "SRd8c",
+                          "name": "chartGrid2C",
+                          "width": "fill_container",
+                          "height": 1,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border-subtle"
+                          }
+                        },
+                        {
+                          "type": "line",
+                          "id": "PppLS",
+                          "name": "chartGrid3C",
+                          "width": "fill_container",
+                          "height": 1,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$color-border-subtle"
+                          }
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iLe5e",
+                          "name": "chartTipC",
+                          "fill": "$color-surface",
+                          "cornerRadius": "$radius-sm",
+                          "effect": [
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#0000001A",
+                              "offset": {
+                                "x": 0,
+                                "y": 10
+                              },
+                              "blur": 15,
+                              "spread": -3
+                            },
+                            {
+                              "type": "shadow",
+                              "shadowType": "outer",
+                              "color": "#0000000D",
+                              "offset": {
+                                "x": 0,
+                                "y": 4
+                              },
+                              "blur": 6,
+                              "spread": -2
+                            }
+                          ],
+                          "padding": "$space-sm",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yspBK",
+                              "name": "chartTipTextC",
+                              "fill": "$color-text-primary",
+                              "content": "12 defects",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DjEs8",
+                          "name": "axisRowI",
+                          "width": "fill_container",
+                          "padding": [
+                            0,
+                            "$space-sm"
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aKYne",
+                              "name": "axisLeftI",
+                              "fill": "$gray-500",
+                              "content": "00:00",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HPBfO",
+                              "name": "axisRightI",
+                              "fill": "$gray-500",
+                              "content": "24:00",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "52dmL",
+                  "name": "C5 Progress Indicator",
+                  "reusable": true,
+                  "width": 520,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "layout": "vertical",
+                  "gap": "$space-sm",
+                  "padding": "$space-sm",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yrpA1",
+                      "name": "progTitleD",
+                      "fill": "$color-text-secondary",
+                      "content": "Inspection Completion",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-body",
+                      "fontWeight": "$weight-medium"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4tBYg",
+                      "name": "linearWrapD",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-xs",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "aR9lx",
+                          "name": "linearMetaD",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PDXJ4",
+                              "name": "linearLabelD",
+                              "fill": "$color-text-tertiary",
+                              "content": "Target",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gh4iO",
+                              "name": "linearPctD",
+                              "fill": "$color-text-primary",
+                              "content": "72%",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "98ag5",
+                          "name": "linearTrackD",
+                          "width": "fill_container",
+                          "height": 12,
+                          "fill": "$gray-200",
+                          "cornerRadius": "$radius-full",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ZO6nQ",
+                              "name": "linearFillD",
+                              "width": 330,
+                              "height": "fill_container",
+                              "fill": "$color-success",
+                              "cornerRadius": "$radius-full"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pN6kE",
+                      "name": "circleRowD",
+                      "width": "fill_container",
+                      "gap": "$space-lg",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LCRjf",
+                          "name": "ringWrapD",
+                          "width": 64,
+                          "height": 64,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "uKYmf",
+                              "x": 0,
+                              "y": 0,
+                              "name": "ringBgD",
+                              "fill": "#00000000",
+                              "width": 64,
+                              "height": 64,
+                              "stroke": {
+                                "thickness": 4,
+                                "fill": "$gray-200"
+                              }
+                            },
+                            {
+                              "type": "ellipse",
+                              "id": "VizsV",
+                              "x": 0,
+                              "y": 0,
+                              "name": "ringProgD",
+                              "startAngle": -90,
+                              "sweepAngle": 252,
+                              "fill": "#00000000",
+                              "width": 64,
+                              "height": 64,
+                              "stroke": {
+                                "thickness": 4,
+                                "fill": "$color-success"
+                              }
+                            },
+                            {
+                              "type": "text",
+                              "id": "82dSn",
+                              "x": 17,
+                              "y": 24,
+                              "name": "ringTextD",
+                              "fill": "$color-text-primary",
+                              "content": "72%",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LA5CY",
+                  "name": "C6 Alert Card",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "left": 4
+                    },
+                    "fill": "$color-error"
+                  },
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#0000000D",
+                    "offset": {
+                      "x": 0,
+                      "y": 1
+                    },
+                    "blur": 2
+                  },
+                  "gap": "$space-md",
+                  "padding": "$space-lg",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "j6XUw",
+                      "name": "alertIconWrapD",
+                      "width": 24,
+                      "height": 24,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "F65c4",
+                          "name": "alertIconD",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "triangle-alert",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-error"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9eceh",
+                      "name": "alertContentD",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-xs",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e4BO3",
+                          "name": "alertTitleD",
+                          "fill": "$color-text-primary",
+                          "content": "Critical Defect Threshold Exceeded",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "$weight-semibold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KP66Y",
+                          "name": "alertMsgD",
+                          "fill": "$color-text-secondary",
+                          "content": "Line A exceeded 5% defect rate in the last 30 minutes.",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XOcD6",
+                          "name": "alertMetaD",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lz3BO",
+                              "name": "alertTimeD",
+                              "fill": "$color-text-tertiary",
+                              "content": "2 min ago",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "31i0Q",
+                              "name": "alertActsD",
+                              "gap": "$space-md",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FiSpa",
+                                  "name": "alertAct1D",
+                                  "fill": "$color-error",
+                                  "content": "Acknowledge",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-bodySmall",
+                                  "fontWeight": "$weight-medium"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ge3kh",
+                                  "name": "alertAct2D",
+                                  "fill": "$color-error",
+                                  "content": "Open Details",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-bodySmall",
+                                  "fontWeight": "$weight-medium"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dzMon",
+          "name": "Section/Interactive",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$space-lg",
+          "children": [
+            {
+              "type": "text",
+              "id": "sD4ic",
+              "name": "intTitleA",
+              "fill": "$color-text-primary",
+              "content": "Interactive Components",
+              "fontFamily": "$font-primary",
+              "fontSize": "$typo-heading1",
+              "fontWeight": "$weight-semibold"
+            },
+            {
+              "type": "frame",
+              "id": "qnIqU",
+              "name": "Interactive Components",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-xl",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6LI7a",
+                  "name": "C7 Button",
+                  "reusable": true,
+                  "height": 40,
+                  "fill": "$color-primary",
+                  "cornerRadius": "$radius-md",
+                  "gap": "$space-sm",
+                  "padding": [
+                    "$space-sm",
+                    "$space-lg"
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "mMp6u",
+                      "name": "btnIconE",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "play",
+                      "iconFontFamily": "lucide",
+                      "fill": "$white"
+                    },
+                    {
+                      "type": "text",
+                      "id": "fFRHC",
+                      "name": "btnLabelE",
+                      "fill": "$white",
+                      "content": "Run Inspection",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-body",
+                      "fontWeight": "$weight-medium"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "35Gn7",
+                      "name": "btnSpinnerE",
+                      "enabled": false,
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "loader-circle",
+                      "iconFontFamily": "lucide",
+                      "fill": "$white"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1eM4L",
+                  "name": "C8 Input Field",
+                  "reusable": true,
+                  "width": 420,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": "$space-xs",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IHxXw",
+                      "name": "inputLabelE",
+                      "fill": "$color-text-secondary",
+                      "content": "Batch ID",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-bodySmall",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hOIwe",
+                      "name": "inputShellE",
+                      "width": "fill_container",
+                      "height": 40,
+                      "fill": "$color-surface",
+                      "cornerRadius": "$radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "gap": "$space-sm",
+                      "padding": [
+                        10,
+                        "$space-md"
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "ShzVf",
+                          "name": "inputIconE",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "hash",
+                          "iconFontFamily": "lucide",
+                          "fill": "$gray-400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Q7WRo",
+                          "name": "inputValueE",
+                          "fill": "$gray-500",
+                          "content": "Enter batch number",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "5Tt1s",
+                      "name": "inputHelperE",
+                      "fill": "$gray-500",
+                      "content": "Use the ID printed on the pallet label",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-bodySmall",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Fmsze",
+                      "name": "inputErrorE",
+                      "enabled": false,
+                      "fill": "$color-error",
+                      "content": "Batch ID is required",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-bodySmall",
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PClH7",
+                  "name": "C9 Dropdown / Select",
+                  "reusable": true,
+                  "width": 420,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": "$space-xs",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "tvFnR",
+                      "name": "ddLabelF",
+                      "fill": "$color-text-secondary",
+                      "content": "Production Line",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-bodySmall",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4DEv7",
+                      "name": "ddTriggerF",
+                      "width": "fill_container",
+                      "height": 40,
+                      "fill": "$color-surface",
+                      "cornerRadius": "$radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "padding": [
+                        10,
+                        "$space-md"
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T0RGL",
+                          "name": "ddValueF",
+                          "fill": "$gray-500",
+                          "content": "Select line",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "h11pv",
+                          "name": "ddChevronF",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "$gray-400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Xo2wn",
+                      "name": "ddPanelF",
+                      "width": "fill_container",
+                      "fill": "$color-surface",
+                      "cornerRadius": "$radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border-subtle"
+                      },
+                      "effect": [
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000001A",
+                          "offset": {
+                            "x": 0,
+                            "y": 10
+                          },
+                          "blur": 15,
+                          "spread": -3
+                        },
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000000D",
+                          "offset": {
+                            "x": 0,
+                            "y": 4
+                          },
+                          "blur": 6,
+                          "spread": -2
+                        }
+                      ],
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uPWsh",
+                          "name": "opt1F",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "$color-primary-light",
+                          "padding": [
+                            0,
+                            "$space-md"
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YywE1",
+                              "name": "opt1TextF",
+                              "fill": "$color-text-primary",
+                              "content": "Line A",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "7hiiF",
+                              "name": "opt1CheckF",
+                              "width": 16,
+                              "height": 16,
+                              "iconFontName": "check",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-primary"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wPPzI",
+                          "name": "opt2F",
+                          "width": "fill_container",
+                          "height": 40,
+                          "fill": "$gray-50",
+                          "padding": [
+                            0,
+                            "$space-md"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gawtx",
+                              "name": "opt2TextF",
+                              "fill": "$color-text-primary",
+                              "content": "Line B",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eZyRM",
+                          "name": "opt3F",
+                          "width": "fill_container",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            "$space-md"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "vG2EW",
+                              "name": "opt3TextF",
+                              "fill": "$color-text-primary",
+                              "content": "Line C",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OU7g2",
+                  "name": "C10 Date Range Picker",
+                  "reusable": true,
+                  "width": 560,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": "$space-xs",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "W83SQ",
+                      "name": "dateLabelF",
+                      "fill": "$color-text-secondary",
+                      "content": "Date Range",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-bodySmall",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JTIEx",
+                      "name": "dateTriggerF",
+                      "width": "fill_container",
+                      "height": 40,
+                      "fill": "$color-surface",
+                      "cornerRadius": "$radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border"
+                      },
+                      "padding": [
+                        10,
+                        "$space-md"
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qRILg",
+                          "name": "dateTextF",
+                          "fill": "$color-text-primary",
+                          "content": "Jan 01, 2026 - Jan 31, 2026",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "KVvlH",
+                          "name": "dateIconG",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "calendar",
+                          "iconFontFamily": "lucide",
+                          "fill": "$gray-400"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "v4Ejo",
+                      "name": "datePanelG",
+                      "width": "fill_container",
+                      "fill": "$color-surface",
+                      "cornerRadius": "$radius-md",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border-subtle"
+                      },
+                      "effect": [
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000001A",
+                          "offset": {
+                            "x": 0,
+                            "y": 10
+                          },
+                          "blur": 15,
+                          "spread": -3
+                        },
+                        {
+                          "type": "shadow",
+                          "shadowType": "outer",
+                          "color": "#0000000D",
+                          "offset": {
+                            "x": 0,
+                            "y": 4
+                          },
+                          "blur": 6,
+                          "spread": -2
+                        }
+                      ],
+                      "gap": "$space-lg",
+                      "padding": "$space-lg",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "4hYFI",
+                          "name": "presetListG",
+                          "width": 170,
+                          "layout": "vertical",
+                          "gap": "$space-sm",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MEJ93",
+                              "name": "preset1G",
+                              "width": "fill_container",
+                              "height": 32,
+                              "fill": "$gray-100",
+                              "cornerRadius": "$radius-sm",
+                              "padding": [
+                                0,
+                                "$space-md"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "4Dnl0",
+                                  "name": "preset1TextG",
+                                  "fill": "$color-text-primary",
+                                  "content": "Last 7 days",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Fh9AP",
+                              "name": "preset2G",
+                              "width": "fill_container",
+                              "height": 32,
+                              "padding": [
+                                0,
+                                "$space-md"
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "E7YKD",
+                                  "name": "preset2TextG",
+                                  "fill": "$color-text-secondary",
+                                  "content": "This Month",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-body",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nfy1o",
+                          "name": "calAreaG",
+                          "width": "fill_container",
+                          "fill": "$gray-50",
+                          "cornerRadius": "$radius-sm",
+                          "layout": "vertical",
+                          "gap": "$space-md",
+                          "padding": "$space-sm",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yj2AQ",
+                              "name": "monthTextG",
+                              "fill": "$color-text-primary",
+                              "content": "January 2026",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "$weight-semibold"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "J2FSE",
+                  "name": "C11 Modal / Dialog",
+                  "reusable": true,
+                  "width": 800,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-lg",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000001A",
+                      "offset": {
+                        "x": 0,
+                        "y": 20
+                      },
+                      "blur": 25,
+                      "spread": -5
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000000A",
+                      "offset": {
+                        "x": 0,
+                        "y": 10
+                      },
+                      "blur": 10,
+                      "spread": -5
+                    }
+                  ],
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "uGwIR",
+                      "name": "modalHeaderF",
+                      "width": "fill_container",
+                      "height": 72,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "padding": [
+                        0,
+                        "$space-xl"
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PF5Es",
+                          "name": "modalTitleF",
+                          "fill": "$color-text-primary",
+                          "content": "Confirm Inspection Submission",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-heading2",
+                          "fontWeight": "$weight-semibold"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "vmbzW",
+                          "name": "modalCloseF",
+                          "width": 40,
+                          "height": 40,
+                          "fill": "$gray-100",
+                          "cornerRadius": "$radius-md",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "plGfn",
+                              "name": "modalCloseIconF",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "x",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-text-secondary"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dDU3I",
+                      "name": "modalContentF",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-md",
+                      "padding": "$space-xl",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OPFyL",
+                          "name": "modalText1F",
+                          "fill": "$color-text-secondary",
+                          "content": "This action will lock the current batch and notify QA reviewers.",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fphqt",
+                          "name": "modalText2F",
+                          "fill": "$color-text-tertiary",
+                          "content": "Please review all measurements before continuing.",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KBSjS",
+                      "name": "modalFooterF",
+                      "width": "fill_container",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "top": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "gap": "$space-md",
+                      "padding": [
+                        "$space-lg",
+                        "$space-xl"
+                      ],
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "F8nUc",
+                          "type": "ref",
+                          "ref": "6LI7a",
+                          "fill": "$gray-100",
+                          "name": "modalCancelF",
+                          "descendants": {
+                            "mMp6u": {
+                              "enabled": false
+                            },
+                            "fFRHC": {
+                              "content": "Cancel",
+                              "fill": "$color-text-primary"
+                            },
+                            "35Gn7": {
+                              "enabled": false
+                            }
+                          }
+                        },
+                        {
+                          "id": "n8TaU",
+                          "type": "ref",
+                          "ref": "6LI7a",
+                          "name": "modalConfirmF",
+                          "descendants": {
+                            "mMp6u": {
+                              "enabled": false
+                            },
+                            "fFRHC": {
+                              "content": "Confirm"
+                            },
+                            "35Gn7": {
+                              "enabled": false
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NnSrF",
+                  "name": "C12 Search Input",
+                  "reusable": true,
+                  "width": 420,
+                  "height": 40,
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "gap": "$space-sm",
+                  "padding": [
+                    10,
+                    "$space-md"
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "4XnxO",
+                      "name": "searchIconE",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "search",
+                      "iconFontFamily": "lucide",
+                      "fill": "$gray-400"
+                    },
+                    {
+                      "type": "text",
+                      "id": "rPNVp",
+                      "name": "searchTextE",
+                      "fill": "$gray-500",
+                      "content": "Search inspections, lines, operators...",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "pQX1f",
+                      "name": "searchClearE",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "x",
+                      "iconFontFamily": "lucide",
+                      "fill": "$gray-400"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "O3AGU",
+                      "name": "searchLoadE",
+                      "enabled": false,
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "loader-circle",
+                      "iconFontFamily": "lucide",
+                      "fill": "$gray-400"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "aiOfY",
+          "name": "Section/Layout",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$space-lg",
+          "children": [
+            {
+              "type": "text",
+              "id": "mVMjl",
+              "name": "layTitleA",
+              "fill": "$color-text-primary",
+              "content": "Layout Components",
+              "fontFamily": "$font-primary",
+              "fontSize": "$typo-heading1",
+              "fontWeight": "$weight-semibold"
+            },
+            {
+              "type": "frame",
+              "id": "htcG0",
+              "name": "Layout Components",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-xl",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "i3iJV",
+                  "name": "C13 Card Container",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "fill": "$color-surface",
+                  "cornerRadius": "$radius-md",
+                  "effect": [
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000001A",
+                      "offset": {
+                        "x": 0,
+                        "y": 4
+                      },
+                      "blur": 6,
+                      "spread": -1
+                    },
+                    {
+                      "type": "shadow",
+                      "shadowType": "outer",
+                      "color": "#0000000F",
+                      "offset": {
+                        "x": 0,
+                        "y": 2
+                      },
+                      "blur": 4,
+                      "spread": -1
+                    }
+                  ],
+                  "layout": "vertical",
+                  "gap": "$space-md",
+                  "padding": "$space-lg",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "h6P4G",
+                      "name": "cardHeaderG",
+                      "width": "fill_container",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "padding": [
+                        0,
+                        "$space-sm"
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "l3h3i",
+                          "name": "cardHeaderTextG",
+                          "fill": "$color-text-primary",
+                          "content": "Card Header",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-heading3",
+                          "fontWeight": "$weight-semibold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "nPKY2",
+                      "name": "cardBodyG",
+                      "fill": "$color-text-secondary",
+                      "content": "Body content area for grouped information and data modules.",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-body",
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GDmN0",
+                      "name": "cardFooterG",
+                      "width": "fill_container",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "top": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "padding": [
+                        "$space-sm",
+                        0
+                      ],
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "w7v0n",
+                          "name": "cardFooterTextG",
+                          "fill": "$color-primary",
+                          "content": "View details",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-bodySmall",
+                          "fontWeight": "$weight-medium"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7e0Lo",
+                  "name": "C14 Sidebar Navigation",
+                  "reusable": true,
+                  "width": 240,
+                  "fill": "$color-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "right": 1
+                    },
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LVUd9",
+                      "name": "sideHeadG",
+                      "width": "fill_container",
+                      "height": 56,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      },
+                      "padding": [
+                        0,
+                        "$space-lg"
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8oKlL",
+                          "name": "sideTitleG",
+                          "fill": "$color-text-primary",
+                          "content": "Navigation",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-body",
+                          "fontWeight": "$weight-semibold"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jR5Do",
+                      "name": "sideNavG",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-sm",
+                      "padding": "$space-sm",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QYYnw",
+                          "name": "sideItemActiveG",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "$color-primary-light",
+                          "cornerRadius": "$radius-sm",
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": {
+                              "left": 3
+                            },
+                            "fill": "$color-primary"
+                          },
+                          "gap": "$space-sm",
+                          "padding": [
+                            0,
+                            "$space-md"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "EQTL8",
+                              "name": "sideItemActiveIconG",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "layout-dashboard",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-primary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "t4gVZ",
+                              "name": "sideItemActiveTextG",
+                              "fill": "$color-primary",
+                              "content": "Dashboard",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o9zDI",
+                          "name": "sideItem2G",
+                          "width": "fill_container",
+                          "height": 44,
+                          "fill": "$gray-100",
+                          "cornerRadius": "$radius-sm",
+                          "gap": "$space-sm",
+                          "padding": [
+                            0,
+                            "$space-md"
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "z63qY",
+                              "name": "sideItem2IconG",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "clipboard-list",
+                              "iconFontFamily": "lucide",
+                              "fill": "$color-text-secondary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xYDDr",
+                              "name": "sideItem2TextG",
+                              "fill": "$color-text-secondary",
+                              "content": "Inspections",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vU68Y",
+                      "name": "sideCollapseG",
+                      "width": "fill_container",
+                      "height": 44,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "fjdco",
+                          "name": "sideCollapseIconG",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "panel-left-close",
+                          "iconFontFamily": "lucide",
+                          "fill": "$color-text-tertiary"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nap4h",
+                  "name": "C15 Page Header",
+                  "reusable": true,
+                  "width": "fill_container",
+                  "fill": "$color-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$color-border"
+                  },
+                  "layout": "vertical",
+                  "gap": "$space-sm",
+                  "padding": [
+                    "$space-xl",
+                    "$space-2xl"
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Fslrz",
+                      "name": "crumbRowH",
+                      "width": "fill_container",
+                      "gap": "$space-xs",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "SbmwF",
+                          "name": "crumb1H",
+                          "fill": "$color-text-tertiary",
+                          "content": "Quality Control",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-bodySmall",
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "zdQMc",
+                          "name": "crumbSepH",
+                          "width": 12,
+                          "height": 12,
+                          "iconFontName": "chevron-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "$gray-400"
+                        },
+                        {
+                          "type": "text",
+                          "id": "L82XT",
+                          "name": "crumb2H",
+                          "fill": "$color-text-secondary",
+                          "content": "Dashboard",
+                          "fontFamily": "Inter",
+                          "fontSize": "$typo-bodySmall",
+                          "fontWeight": "$weight-medium"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "517ir",
+                      "name": "headRowH",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tBjtH",
+                          "name": "headTitleWrapH",
+                          "layout": "vertical",
+                          "gap": "$space-xs",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "amtfR",
+                              "name": "headTitleH",
+                              "fill": "$color-text-primary",
+                              "content": "Inspection Overview",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-display",
+                              "fontWeight": "$weight-semibold"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gwr6z",
+                              "name": "headSubH",
+                              "fill": "$gray-600",
+                              "content": "Monitor line performance, defects, and resolution status",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uTp5Q",
+                          "name": "headActionsH",
+                          "gap": "$space-md",
+                          "children": [
+                            {
+                              "id": "LJtZn",
+                              "type": "ref",
+                              "ref": "6LI7a",
+                              "fill": "$gray-100",
+                              "name": "action1H",
+                              "descendants": {
+                                "mMp6u": {
+                                  "enabled": false
+                                },
+                                "fFRHC": {
+                                  "content": "Export",
+                                  "fill": "$color-text-primary"
+                                },
+                                "35Gn7": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "xSCAW",
+                              "type": "ref",
+                              "ref": "6LI7a",
+                              "name": "action2H",
+                              "descendants": {
+                                "mMp6u": {
+                                  "enabled": false
+                                },
+                                "fFRHC": {
+                                  "content": "New Inspection"
+                                },
+                                "35Gn7": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "S60sO",
+                      "name": "tabsWrapH",
+                      "width": "fill_container",
+                      "gap": "$space-xs",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UNNBv",
+                          "name": "tab1H",
+                          "height": 40,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": {
+                              "bottom": 2
+                            },
+                            "fill": "$color-primary"
+                          },
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "titcm",
+                              "name": "tab1TextH",
+                              "fill": "$color-primary",
+                              "content": "Overview",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "5ZWEc",
+                          "name": "tab2H",
+                          "height": 40,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": {
+                              "bottom": 2
+                            },
+                            "fill": "#00000000"
+                          },
+                          "padding": [
+                            0,
+                            "$space-lg"
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yuGmD",
+                              "name": "tab2TextH",
+                              "fill": "$color-text-secondary",
+                              "content": "Alerts",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-body",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TgomA",
+          "name": "Section/Variant Masters",
+          "width": "fill_container",
+          "fill": "$color-surface",
+          "cornerRadius": "$radius-md",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "$color-border-subtle"
+          },
+          "layout": "vertical",
+          "gap": "$space-lg",
+          "padding": "$space-lg",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ht6ib",
+              "name": "varTitleA",
+              "fill": "$color-text-primary",
+              "content": "Variant Masters (Reusable)",
+              "fontFamily": "Inter",
+              "fontSize": "$typo-heading1",
+              "fontWeight": "$weight-semibold"
+            },
+            {
+              "type": "text",
+              "id": "V5gxH",
+              "name": "varSubA",
+              "fill": "$color-text-tertiary",
+              "content": "Dedicated variant components for direct consumption",
+              "fontFamily": "Inter",
+              "fontSize": "$typo-body",
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "z97rh",
+              "name": "Variants/Data",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "iQD9M",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "WeMK0",
+                  "name": "C1/KPI/Default",
+                  "width": 520,
+                  "descendants": {
+                    "8ReOn": {
+                      "content": "Total Inspections"
+                    },
+                    "2kmvN": {
+                      "content": "124"
+                    },
+                    "BoXyh": {
+                      "content": ""
+                    },
+                    "cBHtN": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "Rp7vT",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "WeMK0",
+                  "name": "C1/KPI/With Sparkline",
+                  "width": 520,
+                  "descendants": {
+                    "8ReOn": {
+                      "content": "Yield Rate"
+                    },
+                    "2kmvN": {
+                      "content": "98.4"
+                    },
+                    "BoXyh": {
+                      "content": "%"
+                    }
+                  }
+                },
+                {
+                  "id": "tFHcB",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Success",
+                  "descendants": {
+                    "zrkRI": {
+                      "fill": "$color-success"
+                    },
+                    "zATd3": {
+                      "content": "PASS",
+                      "fill": "$color-success"
+                    }
+                  }
+                },
+                {
+                  "id": "VHamG",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Warning",
+                  "fill": "$color-warning-light",
+                  "descendants": {
+                    "zrkRI": {
+                      "fill": "$color-warning"
+                    },
+                    "zATd3": {
+                      "content": "WARNING",
+                      "fill": "$color-warning"
+                    }
+                  }
+                },
+                {
+                  "id": "MU8ax",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Error",
+                  "fill": "$color-error-light",
+                  "descendants": {
+                    "zrkRI": {
+                      "fill": "$color-error"
+                    },
+                    "zATd3": {
+                      "content": "FAIL",
+                      "fill": "$color-error"
+                    }
+                  }
+                },
+                {
+                  "id": "Fhfdj",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Info",
+                  "fill": "$color-primary-light",
+                  "descendants": {
+                    "zrkRI": {
+                      "fill": "$color-primary"
+                    },
+                    "zATd3": {
+                      "content": "INFO",
+                      "fill": "$color-primary"
+                    }
+                  }
+                },
+                {
+                  "id": "nsqex",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Neutral",
+                  "fill": "$gray-100",
+                  "descendants": {
+                    "zrkRI": {
+                      "fill": "$gray-500"
+                    },
+                    "zATd3": {
+                      "content": "NORMAL",
+                      "fill": "$gray-700"
+                    }
+                  }
+                },
+                {
+                  "id": "NUijI",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "LA5CY",
+                  "name": "C6/Alert/Critical",
+                  "width": 520,
+                  "descendants": {
+                    "e4BO3": {
+                      "content": "Critical Alert"
+                    }
+                  }
+                },
+                {
+                  "id": "Ww6ts",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "LA5CY",
+                  "name": "C6/Alert/Warning",
+                  "width": 520,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "left": 4
+                    },
+                    "fill": "$color-warning"
+                  },
+                  "descendants": {
+                    "F65c4": {
+                      "iconFontName": "triangle-alert",
+                      "fill": "$color-warning"
+                    },
+                    "e4BO3": {
+                      "content": "Warning Alert"
+                    },
+                    "FiSpa": {
+                      "fill": "$color-warning"
+                    },
+                    "ge3kh": {
+                      "fill": "$color-warning"
+                    }
+                  }
+                },
+                {
+                  "id": "Sg5hi",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "LA5CY",
+                  "name": "C6/Alert/Info",
+                  "width": 520,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": {
+                      "left": 4
+                    },
+                    "fill": "$color-primary"
+                  },
+                  "descendants": {
+                    "F65c4": {
+                      "iconFontName": "info",
+                      "fill": "$color-primary"
+                    },
+                    "e4BO3": {
+                      "content": "Info Alert"
+                    },
+                    "FiSpa": {
+                      "fill": "$color-primary"
+                    },
+                    "ge3kh": {
+                      "fill": "$color-primary"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "shMAT",
+              "name": "Variants/Data 2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "zNKJM",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "UX7KX",
+                  "name": "C3/Data Table/Default",
+                  "width": 1100
+                },
+                {
+                  "id": "4xUbe",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "UX7KX",
+                  "name": "C3/Data Table/No Selection",
+                  "width": 1100,
+                  "descendants": {
+                    "GvdWi": {
+                      "fill": "$color-surface",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$color-border-subtle"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "y3Yte",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "KEgGp",
+                  "name": "C4/Chart/Line",
+                  "width": 520,
+                  "descendants": {
+                    "1ccZ8": {
+                      "content": "Line Chart"
+                    }
+                  }
+                },
+                {
+                  "id": "WkX7J",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "KEgGp",
+                  "name": "C4/Chart/Bar",
+                  "width": 520,
+                  "descendants": {
+                    "1ccZ8": {
+                      "content": "Bar Chart"
+                    },
+                    "c6raH": {
+                      "content": "Weekly distribution"
+                    }
+                  }
+                },
+                {
+                  "id": "HDgar",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "KEgGp",
+                  "name": "C4/Chart/Donut",
+                  "width": 520,
+                  "descendants": {
+                    "1ccZ8": {
+                      "content": "Donut Chart"
+                    },
+                    "c6raH": {
+                      "content": "Category composition"
+                    },
+                    "8R0xb": {
+                      "height": 260
+                    }
+                  }
+                },
+                {
+                  "id": "PIoCT",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "52dmL",
+                  "name": "C5/Progress/Linear",
+                  "width": 520,
+                  "descendants": {
+                    "pN6kE": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "LJaHY",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "52dmL",
+                  "name": "C5/Progress/Circular",
+                  "width": 520,
+                  "descendants": {
+                    "4tBYg": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "PyrVe",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "52dmL",
+                  "name": "C5/Progress/Percent Fill",
+                  "width": 520,
+                  "descendants": {
+                    "yrpA1": {
+                      "content": "Quality Score"
+                    },
+                    "gh4iO": {
+                      "content": "88%"
+                    },
+                    "ZO6nQ": {
+                      "width": 400,
+                      "fill": "$color-primary"
+                    },
+                    "pN6kE": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PyebE",
+              "name": "Variants/Interactive",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "jkbLw",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Primary-MD",
+                  "descendants": {
+                    "fFRHC": {
+                      "content": "Primary"
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "5qayL",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Secondary-MD",
+                  "fill": "$gray-100",
+                  "descendants": {
+                    "mMp6u": {
+                      "fill": "$color-text-secondary"
+                    },
+                    "fFRHC": {
+                      "content": "Secondary",
+                      "fill": "$color-text-primary"
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "qY0Oz",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Outline-MD",
+                  "fill": "$color-surface",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$color-border"
+                  },
+                  "descendants": {
+                    "mMp6u": {
+                      "enabled": false
+                    },
+                    "fFRHC": {
+                      "content": "Outline",
+                      "fill": "$color-text-secondary"
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "j2KoN",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Ghost-MD",
+                  "fill": "#00000000",
+                  "descendants": {
+                    "mMp6u": {
+                      "enabled": false
+                    },
+                    "fFRHC": {
+                      "content": "Ghost",
+                      "fill": "$color-text-secondary"
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "XWWzB",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Icon-Only",
+                  "width": 40,
+                  "descendants": {
+                    "mMp6u": {
+                      "iconFontName": "settings",
+                      "fill": "$white"
+                    },
+                    "fFRHC": {
+                      "enabled": false
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "AsDDt",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Primary-SM",
+                  "height": 32,
+                  "padding": [
+                    4,
+                    12
+                  ],
+                  "descendants": {
+                    "mMp6u": {
+                      "enabled": false
+                    },
+                    "fFRHC": {
+                      "content": "Small",
+                      "fontSize": "$typo-bodySmall"
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "2dM95",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "6LI7a",
+                  "name": "C7/Button/Primary-LG",
+                  "height": 48,
+                  "padding": [
+                    8,
+                    24
+                  ],
+                  "descendants": {
+                    "mMp6u": {
+                      "enabled": false
+                    },
+                    "fFRHC": {
+                      "content": "Large",
+                      "fontSize": "$typo-heading3"
+                    },
+                    "35Gn7": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "qbYa5",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "1eM4L",
+                  "name": "C8/Input/Text",
+                  "width": 320,
+                  "descendants": {
+                    "IHxXw": {
+                      "content": "Name"
+                    },
+                    "ShzVf": {
+                      "iconFontName": "user"
+                    },
+                    "Q7WRo": {
+                      "content": "Enter full name"
+                    }
+                  }
+                },
+                {
+                  "id": "F4VwT",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "1eM4L",
+                  "name": "C8/Input/Number",
+                  "width": 320,
+                  "descendants": {
+                    "IHxXw": {
+                      "content": "Quantity"
+                    },
+                    "ShzVf": {
+                      "iconFontName": "hash"
+                    },
+                    "Q7WRo": {
+                      "content": "0.00"
+                    }
+                  }
+                },
+                {
+                  "id": "Uu3fr",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "1eM4L",
+                  "name": "C8/Input/Search",
+                  "width": 320,
+                  "descendants": {
+                    "IHxXw": {
+                      "content": "Search"
+                    },
+                    "ShzVf": {
+                      "iconFontName": "search"
+                    },
+                    "Q7WRo": {
+                      "content": "Search records..."
+                    }
+                  }
+                },
+                {
+                  "id": "Qz8vg",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "1eM4L",
+                  "name": "C8/Input/Date",
+                  "width": 320,
+                  "descendants": {
+                    "IHxXw": {
+                      "content": "Inspection Date"
+                    },
+                    "ShzVf": {
+                      "iconFontName": "calendar"
+                    },
+                    "Q7WRo": {
+                      "content": "Select date"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FnAvI",
+              "name": "Variants/Interactive 2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "cX0Hg",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "PClH7",
+                  "name": "C9/Select/Single",
+                  "width": 420,
+                  "descendants": {
+                    "tvFnR": {
+                      "content": "Line"
+                    },
+                    "T0RGL": {
+                      "content": "Select one line"
+                    }
+                  }
+                },
+                {
+                  "id": "Tp21P",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "PClH7",
+                  "name": "C9/Select/Multi",
+                  "width": 420,
+                  "descendants": {
+                    "tvFnR": {
+                      "content": "Lines (Multi-select)"
+                    },
+                    "T0RGL": {
+                      "content": "2 selected"
+                    },
+                    "wPPzI": {
+                      "fill": "$color-primary-light"
+                    },
+                    "gawtx": {
+                      "content": "Line B (selected)"
+                    }
+                  }
+                },
+                {
+                  "id": "sRFFt",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "OU7g2",
+                  "name": "C10/DatePicker/Single Date",
+                  "width": 560,
+                  "descendants": {
+                    "W83SQ": {
+                      "content": "Date"
+                    },
+                    "qRILg": {
+                      "content": "Jan 31, 2026"
+                    },
+                    "4hYFI": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "fkelk",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "OU7g2",
+                  "name": "C10/DatePicker/Range",
+                  "width": 560
+                },
+                {
+                  "id": "AMwVe",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "OU7g2",
+                  "name": "C10/DatePicker/Quick Presets",
+                  "width": 560,
+                  "descendants": {
+                    "W83SQ": {
+                      "content": "Date Range (Presets)"
+                    },
+                    "4Dnl0": {
+                      "content": "Today"
+                    },
+                    "E7YKD": {
+                      "content": "Last 30 days"
+                    }
+                  }
+                },
+                {
+                  "id": "UyaPB",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "J2FSE",
+                  "name": "C11/Modal/Standard",
+                  "width": 760
+                },
+                {
+                  "id": "JkkFz",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "J2FSE",
+                  "name": "C11/Modal/Fullscreen",
+                  "width": 1200,
+                  "height": 700,
+                  "cornerRadius": 0
+                },
+                {
+                  "id": "7kdcx",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "NnSrF",
+                  "name": "C12/Search/Standard",
+                  "width": 420
+                },
+                {
+                  "id": "oRpYr",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "NnSrF",
+                  "name": "C12/Search/Pill",
+                  "width": 420,
+                  "cornerRadius": "$radius-full"
+                },
+                {
+                  "id": "kz1C4",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "NnSrF",
+                  "name": "C12/Search/Loading",
+                  "width": 420,
+                  "descendants": {
+                    "4XnxO": {
+                      "enabled": false
+                    },
+                    "rPNVp": {
+                      "content": "Searching..."
+                    },
+                    "O3AGU": {
+                      "enabled": true
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ZBCi3",
+              "name": "Variants/Layout",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "JpXU2",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Size-SM",
+                  "padding": [
+                    4,
+                    8
+                  ],
+                  "descendants": {
+                    "zATd3": {
+                      "fontSize": "$typo-micro",
+                      "content": "SMALL"
+                    }
+                  }
+                },
+                {
+                  "id": "9uUjZ",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Size-MD",
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "descendants": {
+                    "zATd3": {
+                      "fontSize": "$typo-bodySmall",
+                      "content": "MEDIUM"
+                    }
+                  }
+                },
+                {
+                  "id": "dkKhK",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "r2bA2",
+                  "name": "C2/Badge/Size-LG",
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "descendants": {
+                    "zATd3": {
+                      "fontSize": "$typo-body",
+                      "content": "LARGE"
+                    }
+                  }
+                },
+                {
+                  "id": "Q4TXL",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "i3iJV",
+                  "name": "C13/Card/Default",
+                  "width": 1624,
+                  "descendants": {
+                    "h6P4G": {
+                      "enabled": false
+                    },
+                    "GDmN0": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "YJP23",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "i3iJV",
+                  "name": "C13/Card/With Header",
+                  "width": 1624,
+                  "descendants": {
+                    "GDmN0": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "W6hAh",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "i3iJV",
+                  "name": "C13/Card/With Footer",
+                  "width": 1624,
+                  "descendants": {
+                    "h6P4G": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Tu0p9",
+              "name": "Variants/Layout 2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "8uNmE",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "7e0Lo",
+                  "name": "C14/Sidebar/Expanded",
+                  "width": 240
+                },
+                {
+                  "id": "BrgKM",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "7e0Lo",
+                  "name": "C14/Sidebar/Collapsed",
+                  "width": 64,
+                  "descendants": {
+                    "8oKlL": {
+                      "enabled": false,
+                      "content": "",
+                      "fill": "#00000000"
+                    },
+                    "QYYnw": {
+                      "justifyContent": "center",
+                      "padding": 0
+                    },
+                    "t4gVZ": {
+                      "enabled": false,
+                      "content": "",
+                      "fill": "#00000000"
+                    },
+                    "o9zDI": {
+                      "justifyContent": "center",
+                      "padding": 0
+                    },
+                    "xYDDr": {
+                      "enabled": false,
+                      "content": "",
+                      "fill": "#00000000"
+                    }
+                  }
+                },
+                {
+                  "id": "CQQwt",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "nap4h",
+                  "name": "C15/PageHeader/Default",
+                  "width": 1624,
+                  "descendants": {
+                    "S60sO": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "KQ0rF",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "nap4h",
+                  "name": "C15/PageHeader/With Tabs",
+                  "width": 1624
+                },
+                {
+                  "id": "9d3BX",
+                  "type": "ref",
+                  "reusable": true,
+                  "ref": "nap4h",
+                  "name": "C15/PageHeader/Minimal",
+                  "width": 1624,
+                  "descendants": {
+                    "Fslrz": {
+                      "enabled": false
+                    },
+                    "gwr6z": {
+                      "enabled": false
+                    },
+                    "S60sO": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "meX02",
+      "x": 0,
+      "y": 9953,
+      "name": "Page 1 - Quality Overview Dashboard",
+      "width": 1440,
+      "fill": "$color-bg-page",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Orsck",
+          "name": "App Header",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "$color-surface",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "$color-border-subtle"
+          },
+          "padding": [
+            0,
+            "$page-margin"
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "26Fzs",
+              "name": "brandRowA",
+              "gap": "$space-sm",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "vnKWQ",
+                  "name": "brandMarkA",
+                  "fill": "$color-primary",
+                  "width": 12,
+                  "height": 12
+                },
+                {
+                  "type": "text",
+                  "id": "AM2MZ",
+                  "name": "brandTextA",
+                  "fill": "$color-text-primary",
+                  "content": "QC Dashboard",
+                  "fontFamily": "Inter",
+                  "fontSize": "$typo-heading3",
+                  "fontWeight": "$weight-semibold"
+                }
+              ]
+            },
+            {
+              "id": "5rVYb",
+              "type": "ref",
+              "ref": "5qayL",
+              "name": "userMenuA",
+              "descendants": {
+                "mMp6u": {
+                  "iconFontName": "user-circle"
+                },
+                "fFRHC": {
+                  "content": "QA Manager"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "fvHhM",
+          "name": "Main Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": "$space-lg",
+          "padding": [
+            "$space-xl",
+            "$page-margin",
+            "$space-2xl",
+            "$page-margin"
+          ],
+          "children": [
+            {
+              "id": "YQp29",
+              "type": "ref",
+              "ref": "CQQwt",
+              "width": "fill_container",
+              "name": "pageHeadA",
+              "descendants": {
+                "amtfR": {
+                  "content": "Quality Overview Dashboard"
+                },
+                "gwr6z": {
+                  "content": "Real-time quality performance and alerts across all production lines"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "mq2Nj",
+              "name": "Date and Filters",
+              "width": "fill_container",
+              "gap": "$space-md",
+              "justifyContent": "end",
+              "children": [
+                {
+                  "id": "5IdYW",
+                  "type": "ref",
+                  "ref": "OU7g2",
+                  "width": 340,
+                  "name": "dateFilterA",
+                  "descendants": {
+                    "W83SQ": {
+                      "content": "Date Range"
+                    },
+                    "qRILg": {
+                      "content": "Last 30 days"
+                    },
+                    "v4Ejo": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "jmxyq",
+                  "type": "ref",
+                  "ref": "PClH7",
+                  "width": 220,
+                  "name": "shiftFilterA",
+                  "descendants": {
+                    "tvFnR": {
+                      "content": "Shift"
+                    },
+                    "T0RGL": {
+                      "content": "All Shifts"
+                    },
+                    "Xo2wn": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "NeZzQ",
+                  "type": "ref",
+                  "ref": "PClH7",
+                  "width": 220,
+                  "name": "lineFilterA",
+                  "descendants": {
+                    "tvFnR": {
+                      "content": "Production Line"
+                    },
+                    "T0RGL": {
+                      "content": "All Lines"
+                    },
+                    "Xo2wn": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "XXujH",
+              "name": "KPI Grid",
+              "width": "fill_container",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "id": "QLhLn",
+                  "type": "ref",
+                  "ref": "WeMK0",
+                  "width": "fill_container",
+                  "name": "kpi1A",
+                  "descendants": {
+                    "8ReOn": {
+                      "content": "Defect Rate"
+                    },
+                    "2kmvN": {
+                      "content": "2.3"
+                    },
+                    "BoXyh": {
+                      "content": "%"
+                    },
+                    "HXhi0": {
+                      "iconFontName": "trending-down",
+                      "fill": "$color-success"
+                    },
+                    "lsMxs": {
+                      "content": "-0.4% vs prev period",
+                      "fill": "$color-success"
+                    }
+                  }
+                },
+                {
+                  "id": "vgDjW",
+                  "type": "ref",
+                  "ref": "WeMK0",
+                  "width": "fill_container",
+                  "name": "kpi2A",
+                  "descendants": {
+                    "8ReOn": {
+                      "content": "Pass Rate"
+                    },
+                    "2kmvN": {
+                      "content": "97.7"
+                    },
+                    "BoXyh": {
+                      "content": "%"
+                    },
+                    "HXhi0": {
+                      "iconFontName": "trending-up",
+                      "fill": "$color-success"
+                    },
+                    "lsMxs": {
+                      "content": "+0.8% vs prev period",
+                      "fill": "$color-success"
+                    }
+                  }
+                },
+                {
+                  "id": "KTEeG",
+                  "type": "ref",
+                  "ref": "WeMK0",
+                  "width": "fill_container",
+                  "name": "kpi3A",
+                  "descendants": {
+                    "8ReOn": {
+                      "content": "Inspections Completed"
+                    },
+                    "2kmvN": {
+                      "content": "12,480"
+                    },
+                    "BoXyh": {
+                      "content": ""
+                    },
+                    "HXhi0": {
+                      "iconFontName": "trending-up",
+                      "fill": "$color-primary"
+                    },
+                    "lsMxs": {
+                      "content": "+12.4% vs prev period",
+                      "fill": "$color-primary"
+                    },
+                    "cBHtN": {
+                      "enabled": false
+                    }
+                  }
+                },
+                {
+                  "id": "ccH9b",
+                  "type": "ref",
+                  "ref": "WeMK0",
+                  "width": "fill_container",
+                  "fill": "$color-error-light",
+                  "name": "kpi4A",
+                  "descendants": {
+                    "8ReOn": {
+                      "content": "Critical Issues"
+                    },
+                    "2kmvN": {
+                      "content": "3"
+                    },
+                    "BoXyh": {
+                      "content": "active"
+                    },
+                    "HXhi0": {
+                      "iconFontName": "triangle-alert",
+                      "fill": "$color-error"
+                    },
+                    "lsMxs": {
+                      "content": "+1 since yesterday",
+                      "fill": "$color-error"
+                    },
+                    "cBHtN": {
+                      "enabled": false
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WtDIp",
+              "type": "ref",
+              "ref": "KEgGp",
+              "width": "fill_container",
+              "name": "trendChartA",
+              "descendants": {
+                "1ccZ8": {
+                  "content": "Defect Trend"
+                },
+                "c6raH": {
+                  "content": "Daily defect rate (%)"
+                },
+                "8R0xb": {
+                  "height": 300
+                },
+                "yspBK": {
+                  "content": "2.3% on Jan 31"
+                }
+              }
+            },
+            {
+              "type": "frame",
+              "id": "Jbg7w",
+              "name": "Donut + Line Status",
+              "width": "fill_container",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fLPcn",
+                  "name": "Production Line Status",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": "$space-md",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NxP6o",
+                      "name": "lineStatusTitleA",
+                      "fill": "$color-text-primary",
+                      "content": "Production Line Status",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-heading2",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "URYvK",
+                      "name": "lineGridA",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": "$space-md",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XHebf",
+                          "name": "lineRow1B",
+                          "width": "fill_container",
+                          "gap": "$space-md",
+                          "children": [
+                            {
+                              "id": "K6kzl",
+                              "type": "ref",
+                              "ref": "i3iJV",
+                              "width": "fill_container",
+                              "name": "lineCard1B",
+                              "descendants": {
+                                "h6P4G": {
+                                  "enabled": false
+                                },
+                                "nPKY2": {
+                                  "type": "frame",
+                                  "id": "2m2vO",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-sm",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "bJ2CT",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "vrt87",
+                                          "fill": "$color-text-primary",
+                                          "content": "Line 1",
+                                          "fontFamily": "Inter",
+                                          "fontSize": "$typo-heading3",
+                                          "fontWeight": "$weight-semibold"
+                                        },
+                                        {
+                                          "id": "y1qY0",
+                                          "type": "ref",
+                                          "ref": "tFHcB",
+                                          "descendants": {
+                                            "zATd3": {
+                                              "content": "Operational"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "vFYmT",
+                                      "fill": "$color-text-secondary",
+                                      "content": "Pass Rate: 98.6%",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-body",
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "kefld",
+                                      "fill": "$color-text-tertiary",
+                                      "content": "Units Inspected: 2,140",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-bodySmall",
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                "GDmN0": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "xabUX",
+                              "type": "ref",
+                              "ref": "i3iJV",
+                              "width": "fill_container",
+                              "name": "lineCard2B",
+                              "descendants": {
+                                "h6P4G": {
+                                  "enabled": false
+                                },
+                                "nPKY2": {
+                                  "type": "frame",
+                                  "id": "HiV1A",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-sm",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "VtyXM",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "oEBnz",
+                                          "fill": "$color-text-primary",
+                                          "content": "Line 2",
+                                          "fontFamily": "Inter",
+                                          "fontSize": "$typo-heading3",
+                                          "fontWeight": "$weight-semibold"
+                                        },
+                                        {
+                                          "id": "gmOCT",
+                                          "type": "ref",
+                                          "ref": "MU8ax",
+                                          "descendants": {
+                                            "zATd3": {
+                                              "content": "Down"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "p1cLU",
+                                      "fill": "$color-text-secondary",
+                                      "content": "Pass Rate: 91.2%",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-body",
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "0AEzC",
+                                      "fill": "$color-text-tertiary",
+                                      "content": "Units Inspected: 1,780",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-bodySmall",
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                "GDmN0": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Tnd2j",
+                          "name": "lineRow2B",
+                          "width": "fill_container",
+                          "gap": "$space-md",
+                          "children": [
+                            {
+                              "id": "TNIAE",
+                              "type": "ref",
+                              "ref": "i3iJV",
+                              "width": "fill_container",
+                              "name": "lineCard3B",
+                              "descendants": {
+                                "h6P4G": {
+                                  "enabled": false
+                                },
+                                "nPKY2": {
+                                  "type": "frame",
+                                  "id": "1338C",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-sm",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "MtkCK",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "pt96r",
+                                          "fill": "$color-text-primary",
+                                          "content": "Line 3",
+                                          "fontFamily": "Inter",
+                                          "fontSize": "$typo-heading3",
+                                          "fontWeight": "$weight-semibold"
+                                        },
+                                        {
+                                          "id": "D3Lv7",
+                                          "type": "ref",
+                                          "ref": "VHamG",
+                                          "descendants": {
+                                            "zATd3": {
+                                              "content": "Maintenance"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "WoN7U",
+                                      "fill": "$color-text-secondary",
+                                      "content": "Pass Rate: 95.4%",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-body",
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "g42Vp",
+                                      "fill": "$color-text-tertiary",
+                                      "content": "Units Inspected: 1,965",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-bodySmall",
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                "GDmN0": {
+                                  "enabled": false
+                                }
+                              }
+                            },
+                            {
+                              "id": "5souD",
+                              "type": "ref",
+                              "ref": "i3iJV",
+                              "width": "fill_container",
+                              "name": "lineCard4B",
+                              "descendants": {
+                                "h6P4G": {
+                                  "enabled": false
+                                },
+                                "nPKY2": {
+                                  "type": "frame",
+                                  "id": "BUDnl",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": "$space-sm",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "GCgyN",
+                                      "width": "fill_container",
+                                      "justifyContent": "space_between",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "E11Ti",
+                                          "fill": "$color-text-primary",
+                                          "content": "Line 4",
+                                          "fontFamily": "Inter",
+                                          "fontSize": "$typo-heading3",
+                                          "fontWeight": "$weight-semibold"
+                                        },
+                                        {
+                                          "id": "qeaRv",
+                                          "type": "ref",
+                                          "ref": "tFHcB",
+                                          "descendants": {
+                                            "zATd3": {
+                                              "content": "Operational"
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "9N9n0",
+                                      "fill": "$color-text-secondary",
+                                      "content": "Pass Rate: 97.1%",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-body",
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ZFt7H",
+                                      "fill": "$color-text-tertiary",
+                                      "content": "Units Inspected: 2,020",
+                                      "fontFamily": "Inter",
+                                      "fontSize": "$typo-bodySmall",
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                },
+                                "GDmN0": {
+                                  "enabled": false
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "kTvAs",
+                  "name": "Donut Column",
+                  "width": 460,
+                  "layout": "vertical",
+                  "gap": "$space-sm",
+                  "children": [
+                    {
+                      "id": "Gncsb",
+                      "type": "ref",
+                      "ref": "HDgar",
+                      "width": 460,
+                      "name": "donutChartA",
+                      "descendants": {
+                        "1ccZ8": {
+                          "content": "Defect Distribution"
+                        },
+                        "c6raH": {
+                          "content": "Surface, Dimensional, Functional, Cosmetic, Other"
+                        },
+                        "yspBK": {
+                          "content": "Surface Defects 34%"
+                        }
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qC7tR",
+                      "name": "Defect Legend",
+                      "width": "fill_container",
+                      "fill": "$color-surface",
+                      "cornerRadius": "$radius-sm",
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$color-border-subtle"
+                      },
+                      "layout": "vertical",
+                      "gap": "$space-xs",
+                      "padding": "$space-sm",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gDutJ",
+                          "name": "legendRow1C",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "FIjXD",
+                              "name": "legend1LeftC",
+                              "gap": "$space-xs",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "mtJUU",
+                                  "name": "legend1DotC",
+                                  "fill": "$color-primary",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hz3Zj",
+                                  "name": "legend1TextC",
+                                  "fill": "$color-text-secondary",
+                                  "content": "Surface Defects",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-bodySmall",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "ihjYf",
+                              "name": "legend1PctC",
+                              "fill": "$color-text-primary",
+                              "content": "34%",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GekIo",
+                          "name": "legendRow2C",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kfwWF",
+                              "name": "legend2LeftC",
+                              "gap": "$space-xs",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "VTb4T",
+                                  "name": "legend2DotC",
+                                  "fill": "$color-warning",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "VbFBj",
+                                  "name": "legend2TextC",
+                                  "fill": "$color-text-secondary",
+                                  "content": "Dimensional Issues",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-bodySmall",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "Xy2wK",
+                              "name": "legend2PctC",
+                              "fill": "$color-text-primary",
+                              "content": "23%",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gMrbk",
+                          "name": "legendRow3C",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Wtrmg",
+                              "name": "legend3LeftC",
+                              "gap": "$space-xs",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "ioiqo",
+                                  "name": "legend3DotC",
+                                  "fill": "$color-success",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "gPGQG",
+                                  "name": "legend3TextC",
+                                  "fill": "$color-text-secondary",
+                                  "content": "Functional Defects",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-bodySmall",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "eI0aS",
+                              "name": "legend3PctC",
+                              "fill": "$color-text-primary",
+                              "content": "18%",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JK6qR",
+                          "name": "legendRow4C",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "2hoEt",
+                              "name": "legend4LeftC",
+                              "gap": "$space-xs",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "9wWAb",
+                                  "name": "legend4DotC",
+                                  "fill": "$gray-500",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XSBIm",
+                                  "name": "legend4TextC",
+                                  "fill": "$color-text-secondary",
+                                  "content": "Cosmetic + Other",
+                                  "fontFamily": "Inter",
+                                  "fontSize": "$typo-bodySmall",
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "pj1fm",
+                              "name": "legend4PctC",
+                              "fill": "$color-text-primary",
+                              "content": "25%",
+                              "fontFamily": "Inter",
+                              "fontSize": "$typo-bodySmall",
+                              "fontWeight": "$weight-medium"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AM4qR",
+              "name": "Recent Critical Alerts",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": "$space-md",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "16D37",
+                  "name": "alertsHeadB",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ohYOF",
+                      "name": "alertsTitleB",
+                      "fill": "$color-text-primary",
+                      "content": "Recent Critical Alerts",
+                      "fontFamily": "Inter",
+                      "fontSize": "$typo-heading2",
+                      "fontWeight": "$weight-semibold"
+                    },
+                    {
+                      "id": "aFoT2",
+                      "type": "ref",
+                      "ref": "j2KoN",
+                      "name": "alertsViewB",
+                      "descendants": {
+                        "fFRHC": {
+                          "content": "View All Alerts"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "v7xiL",
+                  "type": "ref",
+                  "ref": "NUijI",
+                  "width": "fill_container",
+                  "name": "alert1B",
+                  "descendants": {
+                    "e4BO3": {
+                      "content": "Critical • Functional Defect"
+                    },
+                    "KP66Y": {
+                      "content": "Product ID: PRD-1042 • Torque failure detected on final test"
+                    },
+                    "lz3BO": {
+                      "content": "2 hours ago"
+                    },
+                    "FiSpa": {
+                      "content": "View details"
+                    },
+                    "ge3kh": {
+                      "content": "Acknowledge"
+                    }
+                  }
+                },
+                {
+                  "id": "XRL42",
+                  "type": "ref",
+                  "ref": "Ww6ts",
+                  "width": "fill_container",
+                  "name": "alert2B",
+                  "descendants": {
+                    "e4BO3": {
+                      "content": "Warning • Surface Defect"
+                    },
+                    "KP66Y": {
+                      "content": "Product ID: PRD-1021 • Scratch depth exceeded threshold"
+                    },
+                    "lz3BO": {
+                      "content": "4 hours ago"
+                    },
+                    "FiSpa": {
+                      "content": "View details"
+                    },
+                    "ge3kh": {
+                      "content": "Assign"
+                    }
+                  }
+                },
+                {
+                  "id": "CkNYG",
+                  "type": "ref",
+                  "ref": "NUijI",
+                  "width": "fill_container",
+                  "name": "alert3B",
+                  "descendants": {
+                    "e4BO3": {
+                      "content": "Critical • Dimensional Issue"
+                    },
+                    "KP66Y": {
+                      "content": "Product ID: PRD-1098 • Bore diameter out of tolerance"
+                    },
+                    "lz3BO": {
+                      "content": "6 hours ago"
+                    },
+                    "FiSpa": {
+                      "content": "View details"
+                    },
+                    "ge3kh": {
+                      "content": "Escalate"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "qc-library": [
+      "Default"
+    ]
+  },
+  "variables": {
+    "black": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#000000",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "blue-50": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DBEAFE",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "blue-600": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#2563eb",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "blue-700": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#1D4ED8",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-bg-page": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F9FAFB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-bg-subtle": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F3F4F6",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#D1D5DB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-border-subtle": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E5E7EB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-error": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DC2626",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-error-light": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FEE2E2",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#2563EB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-primary-hover": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#1D4ED8",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-primary-light": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DBEAFE",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-success": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#16A34A",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-success-light": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DCFCE7",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-surface": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-text-primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111827",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-text-secondary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#374151",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-text-tertiary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#6B7280",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-warning": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#EA580C",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "color-warning-light": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFEDD5",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "duration-base": {
+      "type": "string",
+      "value": [
+        {
+          "value": "250ms",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "duration-fast": {
+      "type": "string",
+      "value": [
+        {
+          "value": "150ms",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "duration-slow": {
+      "type": "string",
+      "value": [
+        {
+          "value": "350ms",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "easing-standard": {
+      "type": "string",
+      "value": [
+        {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "font-mono": {
+      "type": "string",
+      "value": [
+        {
+          "value": "JetBrains Mono",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "font-primary": {
+      "type": "string",
+      "value": [
+        {
+          "value": "Inter",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gap-grid": {
+      "type": "number",
+      "value": [
+        {
+          "value": 24,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gap-tight-grid": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-100": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F3F4F6",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-200": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E5E7EB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-300": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#D1D5DB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-400": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#9CA3AF",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-50": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#F9FAFB",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-500": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#6B7280",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-600": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#4B5563",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-700": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#374151",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "gray-900": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#111827",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "green-50": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DCFCE7",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "green-600": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#16A34A",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-library": {
+      "type": "string",
+      "value": [
+        {
+          "value": "Lucide React",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-library-alt": {
+      "type": "string",
+      "value": [
+        {
+          "value": "Heroicons",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-size-lg": {
+      "type": "number",
+      "value": [
+        {
+          "value": 24,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-size-md": {
+      "type": "number",
+      "value": [
+        {
+          "value": 20,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-size-sm": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-stroke-default": {
+      "type": "number",
+      "value": [
+        {
+          "value": 2,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "icon-stroke-delicate": {
+      "type": "number",
+      "value": [
+        {
+          "value": 1.5,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "orange-50": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFEDD5",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "orange-600": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#EA580C",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "padding-card": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "padding-compact": {
+      "type": "number",
+      "value": [
+        {
+          "value": 12,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "page-margin": {
+      "type": "number",
+      "value": [
+        {
+          "value": 32,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "radius-full": {
+      "type": "number",
+      "value": [
+        {
+          "value": 9999,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "radius-lg": {
+      "type": "number",
+      "value": [
+        {
+          "value": 12,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "radius-md": {
+      "type": "number",
+      "value": [
+        {
+          "value": 8,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "radius-none": {
+      "type": "number",
+      "value": [
+        {
+          "value": 0,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "radius-sm": {
+      "type": "number",
+      "value": [
+        {
+          "value": 4,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "red-50": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FEE2E2",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "red-600": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#DC2626",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "rhythm-major": {
+      "type": "number",
+      "value": [
+        {
+          "value": 24,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "rhythm-related": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "shadow-lg": {
+      "type": "string",
+      "value": [
+        {
+          "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "shadow-md": {
+      "type": "string",
+      "value": [
+        {
+          "value": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "shadow-sm": {
+      "type": "string",
+      "value": [
+        {
+          "value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "shadow-xl": {
+      "type": "string",
+      "value": [
+        {
+          "value": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-2xl": {
+      "type": "number",
+      "value": [
+        {
+          "value": 32,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-3xl": {
+      "type": "number",
+      "value": [
+        {
+          "value": 48,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-4xl": {
+      "type": "number",
+      "value": [
+        {
+          "value": 64,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-lg": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-md": {
+      "type": "number",
+      "value": [
+        {
+          "value": 12,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-sm": {
+      "type": "number",
+      "value": [
+        {
+          "value": 8,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-xl": {
+      "type": "number",
+      "value": [
+        {
+          "value": 24,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "space-xs": {
+      "type": "number",
+      "value": [
+        {
+          "value": 4,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-body": {
+      "type": "number",
+      "value": [
+        {
+          "value": 14,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-bodyLarge": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-bodySmall": {
+      "type": "number",
+      "value": [
+        {
+          "value": 12,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-display": {
+      "type": "number",
+      "value": [
+        {
+          "value": 32,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-heading1": {
+      "type": "number",
+      "value": [
+        {
+          "value": 24,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-heading2": {
+      "type": "number",
+      "value": [
+        {
+          "value": 20,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-heading3": {
+      "type": "number",
+      "value": [
+        {
+          "value": 16,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "typo-micro": {
+      "type": "number",
+      "value": [
+        {
+          "value": 11,
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "weight-bold": {
+      "type": "string",
+      "value": [
+        {
+          "value": "700",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "weight-medium": {
+      "type": "string",
+      "value": [
+        {
+          "value": "500",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "weight-regular": {
+      "type": "string",
+      "value": [
+        {
+          "value": "400",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "weight-semibold": {
+      "type": "string",
+      "value": [
+        {
+          "value": "600",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "white": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "font-mono-stack": {
+      "type": "string",
+      "value": [
+        {
+          "value": "JetBrains Mono, \"Courier New\", monospace",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    },
+    "font-primary-stack": {
+      "type": "string",
+      "value": [
+        {
+          "value": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "theme": {
+            "qc-library": "Default"
+          }
+        }
+      ]
+    }
+  }
+}
