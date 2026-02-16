@@ -1,0 +1,112 @@
+.overlay {
+  align-items: center;
+  background-color: var(--color-surface-overlay);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: var(--spacing-xl);
+  position: fixed;
+  z-index: 50;
+}
+
+.modal {
+  background-color: var(--color-surface-default);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-xl);
+  display: grid;
+  max-height: min(85vh, 52rem);
+  overflow: hidden;
+  width: 100%;
+}
+
+.sm {
+  max-width: 32rem;
+}
+
+.md {
+  max-width: 47.5rem;
+}
+
+.lg {
+  max-width: 62.5rem;
+}
+
+.header {
+  align-items: center;
+  border-bottom: var(--border-width) solid var(--color-border-subtle);
+  display: flex;
+  justify-content: space-between;
+  min-height: 4.5rem;
+  padding: 0 var(--spacing-xl);
+}
+
+.title {
+  color: var(--color-text-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin: 0;
+}
+
+.closeButton {
+  align-items: center;
+  background-color: var(--color-background-subtle);
+  border: none;
+  border-radius: var(--border-radius-md);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  display: inline-flex;
+  height: 2.5rem;
+  justify-content: center;
+  width: 2.5rem;
+}
+
+.closeButton:focus-visible {
+  box-shadow: 0 0 0 var(--border-width-thick) var(--color-primary-light);
+  outline: none;
+}
+
+.body {
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-normal);
+  overflow-y: auto;
+  padding: var(--spacing-xl);
+}
+
+.footer {
+  align-items: center;
+  border-top: var(--border-width) solid var(--color-border-subtle);
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: flex-end;
+  padding: var(--spacing-lg) var(--spacing-xl);
+}
+
+@media (max-width: 48rem) {
+  .overlay {
+    align-items: flex-end;
+    padding: var(--spacing-md);
+  }
+
+  .modal {
+    max-height: 90vh;
+  }
+
+  .header {
+    padding: 0 var(--spacing-lg);
+  }
+
+  .title {
+    font-size: var(--font-size-base);
+  }
+
+  .body {
+    padding: var(--spacing-lg);
+  }
+
+  .footer {
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+}

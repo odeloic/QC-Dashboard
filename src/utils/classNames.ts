@@ -1,5 +1,3 @@
-export const cn = (
-  ...classes: Array<string | undefined | null | false>
-): string => {
+export const cn = (...classes: Array<string | undefined | null | false>): string => {
   return classes.filter(Boolean).join(' ')
 }
