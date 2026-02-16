@@ -3,11 +3,22 @@ import '../src/styles/global.css'
 
 const preview: Preview = {
   parameters: {
+    actions: {
+      argTypesRegex: '^on[A-Z].*',
+    },
     controls: {
       matchers: {
         color: /(background|color)$/i,
         date: /Date$/i,
       },
+    },
+    backgrounds: {
+      default: 'app',
+      values: [
+        { name: 'app', value: '#f9fafb' },
+        { name: 'light', value: '#ffffff' },
+        { name: 'dark', value: '#1a1a1a' },
+      ],
     },
 
     a11y: {
