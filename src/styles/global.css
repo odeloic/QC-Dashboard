@@ -1,6 +1,4 @@
-@import './tokens/colors.css';
-@import './tokens/spacing.css';
-@import './tokens/typography.css';
+@import './tokens/index.css';
 
 *,
 *::before,
@@ -16,7 +14,12 @@ body,
 }
 
 body {
+  margin: 0;
   font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-normal);
   color: var(--color-text-primary);
   background-color: var(--color-background-app);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }

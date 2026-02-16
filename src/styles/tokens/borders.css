@@ -1,0 +1,13 @@
+:root {
+  /* Radius tokens from design.pen */
+  --border-radius-none: 0;
+  --border-radius-sm: 0.25rem; /* 4px */
+  --border-radius-md: 0.5rem; /* 8px */
+  --border-radius-lg: 0.75rem; /* 12px */
+  --border-radius-full: 9999px;
+
+  /* Border widths from common stroke usage */
+  --border-width: 1px;
+  --border-width-thick: 2px;
+  --border-width-strong: 4px;
+}
