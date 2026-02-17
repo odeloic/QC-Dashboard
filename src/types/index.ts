@@ -26,6 +26,38 @@ export interface DefectReport {
   reportedAt: string
 }
 
+export interface ChecklistItem {
+  label: string
+  passed: boolean
+}
+
+export interface InspectionAction {
+  resolutionStatus: string
+  notes: string
+  updatedAt: string
+  imageUrl?: string
+}
+
+export interface InspectionQuickStats {
+  todayInspections: number
+  failureRate: number
+  avgTimeSeconds: number
+}
+
+export interface InspectionDetail extends InspectionResult {
+  batch: string
+  inspectionTime: string
+  checklist: ChecklistItem[]
+  defectDetails: {
+    severity: DefectSeverity
+    category: string
+    location: string
+    notes: string
+  }[]
+  action: InspectionAction
+  quickStats: InspectionQuickStats
+}
+
 export interface MetricData {
   label: string
   value: string | number

@@ -1,0 +1,462 @@
+/* ─── Page Shell ──────────────────────────────────────────────────────────── */
+
+.page {
+  background: var(--color-background-app);
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ─── App Header (matches QualityOverview) ────────────────────────────────── */
+
+.appHeader {
+  align-items: center;
+  background: var(--color-surface-default);
+  border-bottom: var(--border-width) solid var(--color-border-subtle);
+  display: flex;
+  height: 4rem;
+  justify-content: space-between;
+  padding: 0 var(--spacing-page-margin);
+}
+
+.brandRow {
+  align-items: center;
+  color: var(--color-text-primary);
+  display: inline-flex;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  gap: var(--spacing-sm);
+}
+
+.brandMark {
+  background: var(--color-primary);
+  border-radius: var(--border-radius-full);
+  display: inline-block;
+  height: 0.75rem;
+  width: 0.75rem;
+}
+
+/* ─── Main Content ────────────────────────────────────────────────────────── */
+
+.mainContent {
+  display: grid;
+  gap: var(--spacing-lg);
+  margin: 0 auto;
+  max-width: 100rem;
+  padding: var(--spacing-xl) var(--spacing-page-margin) var(--spacing-2xl);
+}
+
+/* ─── Page Header ─────────────────────────────────────────────────────────── */
+
+.pageHeader {
+  background: var(--color-surface-default);
+  border-bottom: var(--border-width) solid var(--color-border-default);
+  display: grid;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xl) var(--spacing-2xl);
+}
+
+.breadcrumbRow {
+  align-items: center;
+  color: var(--color-text-tertiary);
+  display: inline-flex;
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-xs);
+}
+
+.breadcrumbLink {
+  color: var(--color-text-tertiary);
+  text-decoration: none;
+}
+
+.breadcrumbLink:hover {
+  color: var(--color-primary);
+}
+
+.breadcrumbSep {
+  color: var(--color-text-disabled);
+}
+
+.breadcrumbCurrent {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.titleRow {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.headerText {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.headerText h1 {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  margin: 0;
+}
+
+.headerText p {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+  margin: 0;
+}
+
+.headerActions {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+/* ─── Search & Filters ────────────────────────────────────────────────────── */
+
+.filtersRow {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.searchControl {
+  width: 18.75rem;
+}
+
+/* ─── Table + Detail Layout ───────────────────────────────────────────────── */
+
+.tableDetailLayout {
+  display: grid;
+  gap: var(--spacing-md);
+  grid-template-columns: 1fr 32.5rem;
+  align-items: start;
+}
+
+/* ─── Left / Table Section ────────────────────────────────────────────────── */
+
+.tableSection {
+  display: grid;
+  gap: var(--spacing-md);
+  min-width: 0;
+}
+
+.bulkBar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bulkText {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+}
+
+.bulkActions {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+/* ─── Table typography ────────────────────────────────────────────────────── */
+
+.monoText {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-md);
+}
+
+.activeLink {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.dimText {
+  color: var(--color-text-tertiary);
+}
+
+.defectTypeText {
+  color: var(--color-warning);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+/* ─── Pagination ──────────────────────────────────────────────────────────── */
+
+.pagination {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.paginationText {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.paginationControls {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+/* ─── Right / Detail Panel ────────────────────────────────────────────────── */
+
+.detailPanel {
+  display: grid;
+  gap: var(--spacing-md);
+  position: sticky;
+  top: var(--spacing-lg);
+}
+
+.detailEmpty {
+  align-items: center;
+  background: var(--color-surface-default);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--border-radius-md);
+  display: flex;
+  justify-content: center;
+  min-height: 20rem;
+  padding: var(--spacing-2xl);
+}
+
+.detailEmpty p {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-md);
+  margin: 0;
+  text-align: center;
+}
+
+/* ─── Product Information ─────────────────────────────────────────────────── */
+
+.productInfo {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+
+.productId {
+  color: var(--color-text-primary);
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+.productName {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+}
+
+.productMeta {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.statusRow {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.qualityScore {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+}
+
+.inspectorRow {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.inspectorAvatar {
+  align-items: center;
+  background: var(--color-primary-light);
+  border-radius: var(--border-radius-full);
+  color: var(--color-primary);
+  display: flex;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  height: 1.5rem;
+  justify-content: center;
+  width: 1.5rem;
+}
+
+.inspectorLabel {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+}
+
+/* ─── Checklist & Defect Details ──────────────────────────────────────────── */
+
+.checklistContent {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+
+.checklistRow {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.checklistItem {
+  align-items: center;
+  display: inline-flex;
+  font-size: var(--font-size-sm);
+  gap: var(--spacing-xs);
+}
+
+.checkPass {
+  color: var(--color-success);
+}
+
+.checkFail {
+  color: var(--color-error);
+}
+
+.defectHeading {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.defectTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+}
+
+.defectNotes {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+/* ─── Action Taken ────────────────────────────────────────────────────────── */
+
+.actionContent {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+
+.actionStatusRow {
+  align-items: center;
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.actionStatusLabel {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.actionNotes {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+.actionTimestamp {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.imagePlaceholder {
+  align-items: center;
+  background: var(--color-background-subtle);
+  border: var(--border-width) solid var(--color-border-subtle);
+  border-radius: var(--border-radius-md);
+  display: flex;
+  height: 10rem;
+  justify-content: center;
+}
+
+.imagePlaceholder span {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+/* ─── Quick Stats ─────────────────────────────────────────────────────────── */
+
+.quickStats {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.quickStats span {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+/* ─── Skeleton ────────────────────────────────────────────────────────────── */
+
+.skeletonBlock {
+  animation: pulse 1.5s ease-in-out infinite;
+  background: var(--color-background-subtle);
+  border-radius: var(--border-radius-md);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.skeletonPageHeader {
+  height: 7rem;
+}
+
+.skeletonFilters {
+  height: 2.5rem;
+}
+
+.skeletonTable {
+  height: 24rem;
+}
+
+.skeletonDetail {
+  height: 30rem;
+}
+
+/* ─── Responsive ──────────────────────────────────────────────────────────── */
+
+@media (max-width: 1199px) {
+  .tableDetailLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .detailPanel {
+    position: static;
+  }
+}
+
+@media (max-width: 767px) {
+  .mainContent {
+    padding: var(--spacing-lg) var(--spacing-lg) var(--spacing-2xl);
+  }
+
+  .pageHeader {
+    padding: var(--spacing-lg);
+  }
+
+  .titleRow {
+    flex-direction: column;
+    gap: var(--spacing-md);
+    align-items: flex-start;
+  }
+
+  .filtersRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .searchControl {
+    width: 100%;
+  }
+}
