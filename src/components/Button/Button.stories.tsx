@@ -32,6 +32,12 @@ export const Ghost: Story = {
   },
 }
 
+export const Outline: Story = {
+  args: {
+    variant: 'outline',
+  },
+}
+
 export const Sizes: Story = {
   render: () => (
     <div style={{ display: 'flex', gap: 'var(--spacing-md)', alignItems: 'center' }}>

@@ -17,6 +17,9 @@ export interface DataTableProps<T extends Record<string, unknown>> {
   data: T[]
   loading?: boolean
   onRowClick?: (row: T) => void
+  selectedRowKey?: string | null
+  defaultSelectedRowKey?: string | null
+  onSelectedRowChange?: (rowKey: string, row: T) => void
   emptyMessage?: string
   rowKey?: (row: T, index: number) => string
   className?: string
@@ -60,12 +63,17 @@ export const DataTable = <T extends Record<string, unknown>>({
   data,
   loading = false,
   onRowClick,
+  selectedRowKey,
+  defaultSelectedRowKey = null,
+  onSelectedRowChange,
   emptyMessage = 'No records found.',
   rowKey,
   className,
 }: DataTableProps<T>) => {
   const [sortConfig, setSortConfig] = useState<SortConfig | null>(null)
-  const [selectedRowKey, setSelectedRowKey] = useState<string | null>(null)
+  const [uncontrolledSelectedRowKey, setUncontrolledSelectedRowKey] = useState<string | null>(
+    defaultSelectedRowKey
+  )
 
   const sortedData = useMemo(() => {
     if (!sortConfig) {
@@ -92,6 +100,8 @@ export const DataTable = <T extends Record<string, unknown>>({
 
     return cloned
   }, [columns, data, sortConfig])
+
+  const resolvedSelectedRowKey = selectedRowKey ?? uncontrolledSelectedRowKey
 
   const getKey = (row: T, index: number): string => {
     if (rowKey) {
@@ -184,7 +194,7 @@ export const DataTable = <T extends Record<string, unknown>>({
 
               const row = sortedData[index]
               const key = getKey(row, index)
-              const isSelected = selectedRowKey === key
+              const isSelected = resolvedSelectedRowKey === key
 
               return (
                 <tr
@@ -194,7 +204,10 @@ export const DataTable = <T extends Record<string, unknown>>({
                     isSelected && styles.selectedRow
                   )}
                   onClick={() => {
-                    setSelectedRowKey(key)
+                    if (selectedRowKey === undefined) {
+                      setUncontrolledSelectedRowKey(key)
+                    }
+                    onSelectedRowChange?.(key, row)
                     onRowClick?.(row)
                   }}
                 >

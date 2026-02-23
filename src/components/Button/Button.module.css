@@ -57,6 +57,17 @@
   background-color: var(--color-gray-200);
 }
 
+.outline {
+  background-color: var(--color-surface-default);
+  border-color: var(--color-border-default);
+  color: var(--color-text-secondary);
+}
+
+.outline:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
 .ghost {
   background-color: transparent;
   color: var(--color-text-secondary);
